@@ -1,8 +1,8 @@
 # Skyline Courier — make.fun trial entry
 
 [![make.fun](https://make.fun/badge/best-flight-game-20261219-1200.svg)](https://make.fun/bounty/best-flight-game-20261219-1200)
-[![rank](https://make.fun/badge/best-flight-game-20261219-1200/yara20061029-lab/skyline-courier/rank.svg)](https://make.fun/bounty/best-flight-game-20261219-1200)
-[![reward](https://make.fun/badge/best-flight-game-20261219-1200/yara20061029-lab/skyline-courier/reward.svg)](https://make.fun/bounty/best-flight-game-20261219-1200)
+[![rank](https://make.fun/badge/best-flight-game-20261219-1200/yara20061029/skyline-courier/rank.svg)](https://make.fun/bounty/best-flight-game-20261219-1200)
+[![reward](https://make.fun/badge/best-flight-game-20261219-1200/yara20061029/skyline-courier/reward.svg)](https://make.fun/bounty/best-flight-game-20261219-1200)
 
 An original chase-view flight game, built to enter the make.fun bounty
 **“Make the best flight game”** (`best-flight-game-20261219-1200`).
